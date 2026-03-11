@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Dar El Kaid | Authentic Moroccan Cuisine in Casablanca</title>
+    <meta name="description" content="Experience the best Moroccan cuisine in Casablanca. Restaurant Dar El Kaid offers authentic dishes like chicken couscous and lamb tagine. Open until 12 AM.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#1A1A1A',
+                            light: '#F5F5F0',
+                            accent: '#C0392B'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body text-brand-dark bg-brand-light antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- Header & Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm transition-all duration-300" id="header">
+        <div class="container mx-auto px-4 md:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-utensils text-brand-gold text-2xl"></i>
+                <span class="font-heading font-bold text-2xl tracking-wide">Dar El Kaid</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#about" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="#menu" class="hover:text-brand-gold transition-colors">Menu</a>
+                <a href="#reviews" class="hover:text-brand-gold transition-colors">Reviews</a>
+                <a href="#contact" class="hover:text-brand-gold transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="flex items-center gap-4">
+                <a href="https://eat-now.io" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-white bg-brand-accent hover:bg-brand-dark transition-colors rounded-sm shadow-md">
+                    Find a Table
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-2xl text-brand-dark hover:text-brand-gold focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Dropdown -->
+        <div id="mobile-nav" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full left-0">
+            <div class="flex flex-col px-6 py-4 space-y-4 font-medium text-lg">
+                <a href="#about" class="mobile-link hover:text-brand-gold">About</a>
+                <a href="#menu" class="mobile-link hover:text-brand-gold">Menu</a>
+                <a href="#reviews" class="mobile-link hover:text-brand-gold">Reviews</a>
+                <a href="#contact" class="mobile-link hover:text-brand-gold">Contact</a>
+                <a href="https://eat-now.io" target="_blank" rel="noopener noreferrer" class="text-brand-accent font-bold pt-2 border-t border-gray-100">Find a Table <i class="fa-solid fa-arrow-right ml-1 text-sm"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen min-h-[600px] flex items-center justify-center pt-20">
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 bg-brand-dark/60 z-10"></div>
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1541518763669-27fef04b14ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+
+        <div class="relative z-20 text-center text-white px-4 max-w-4xl mx-auto">
+            <div class="flex justify-center items-center gap-2 mb-6 text-brand-gold">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span class="text-white ml-2 font-medium tracking-wider">4.3 (986 Reviews)</span>
+            </div>
+            <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight drop-shadow-lg">
+                Taste the Soul <br/><span class="text-brand-gold italic">of Morocco</span>
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto text-gray-200">
+                Experience authentic flavors, warm hospitality, and the true essence of Casablanca.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#menu" class="px-8 py-3.5 bg-brand-gold text-white font-bold rounded-sm hover:bg-white hover:text-brand-dark transition-all shadow-lg">
+                    View Our Menu
+                </a>
+                <a href="https://eat-now.io" target="_blank" class="px-8 py-3.5 bg-transparent border-2 border-white text-white font-bold rounded-sm hover:bg-white hover:text-brand-dark transition-all">
+                    Book a Table
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Banner (Status, Location) -->
+    <div class="bg-brand-dark text-white py-4 shadow-inner relative z-30">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm md:text-base gap-4 md:gap-0 font-light">
+            <div class="flex items-center gap-2">
+                <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                <span class="font-medium text-green-400">Open Now</span>
+                <span class="text-gray-400 mx-2">|</span>
+                <span>Closes at 12:00 AM</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-brand-gold"></i>
+                <span>Rue Mohamed El Alaoui, Casablanca</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-brand-gold"></i>
+                <a href="tel:+212662861999" class="hover:text-brand-gold transition-colors">06 62 86 19 99</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 relative">
+                    <img src="https://images.unsplash.com/photo-1590846406792-0adc7f928f1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Moroccan Interior" class="rounded-sm shadow-2xl object-cover h-[500px] w-full">
+                    <!-- Decorative Element -->
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 border-4 border-brand-gold rounded-sm -z-10 hidden md:block"></div>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">Our Story</span>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-6">Welcome to <br>Dar El Kaid</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed text-lg">
+                        Nestled in the heart of Casablanca, Restaurant Dar El Kaid offers an unforgettable culinary journey into authentic Moroccan culture.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+                        From the fragrant spices of our slow-cooked tagines to the delicate fluffiness of our couscous, every dish is prepared with traditional recipes passed down through generations. Step inside and let the warm ambiance, rich decor, and exceptional flavors transport you.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 pt-6 border-t border-gray-100">
+                        <div>
+                            <p class="font-heading text-3xl font-bold text-brand-gold mb-1">980+</p>
+                            <p class="text-sm text-gray-500 uppercase tracking-wide">Happy Reviews</p>
+                        </div>
+                        <div>
+                            <p class="font-heading text-3xl font-bold text-brand-gold mb-1">Authentic</p>
+                            <p class="text-sm text-gray-500 uppercase tracking-wide">Moroccan Cuisine</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlights Section -->
+    <section id="menu" class="py-24 bg-brand-light relative overflow-hidden">
+        <!-- Subtle Pattern Background -->
+        <div class="absolute inset-0 opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/arabesque.png')] pointer-events-none"></div>
+
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-accent font-bold tracking-widest uppercase text-sm mb-4 block">Discover</span>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-6">Menu Highlights</h2>
+                <p class="text-gray-600 text-lg">Explore the rich, aromatic flavors of our most loved dishes.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-white rounded-sm overflow-hidden shadow-md group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cuscús de pollo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-sm text-brand-accent font-bold text-sm shadow-sm">Popular</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Cuscús de Pollo</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Traditional fluffy couscous served with tender chicken, seasonal vegetables, and aromatic broth.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-white rounded-sm overflow-hidden shadow-md group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tajine de Cordero" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-sm text-brand-accent font-bold text-sm shadow-sm">Customer Favorite</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Tajine de Cordero</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">Slow-cooked lamb tagine with prunes, toasted almonds, and a blend of Moroccan spices.</p>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-white rounded-sm overflow-hidden shadow-md group hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1548943487-a2e4f43b4852?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Moroccan Mint Tea" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold mb-2">Authentic Mint Tea</h3>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2">The classic Moroccan green tea, infused with fresh mint leaves and lightly sweetened.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://darelkaid.ma" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-brand-dark text-white font-bold rounded-sm hover:bg-brand-gold transition-colors shadow-lg">
+                    <i class="fa-solid fa-file-pdf"></i> View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="flex justify-center items-center gap-2 mb-4 text-brand-gold text-2xl">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-4">Loved by Guests</h2>
+                <p class="text-gray-600 text-lg">Rated 4.3 based on 986 reviews</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-brand-light p-8 rounded-sm shadow-sm border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-left absolute top-6 right-6 text-4xl text-gray-200"></i>
+                    <div class="flex text-brand-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"Absolutely fantastic! The Cuscús de pollo y tajine de cordero were incredible. A true taste of Morocco in Casablanca."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 font-bold">M</div>
+                        <div>
+                            <p class="font-bold text-sm">Maria S.</p>
+                            <p class="text-xs text-gray-500">3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-brand-light p-8 rounded-sm shadow-sm border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-left absolute top-6 right-6 text-4xl text-gray-200"></i>
+                    <div class="flex text-brand-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"Beautiful atmosphere and excellent service. We went on a Wednesday afternoon when it was 'A little busy', but the food came out perfect."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 font-bold">J</div>
+                        <div>
+                            <p class="font-bold text-sm">James R.</p>
+                            <p class="text-xs text-gray-500">1 week ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-brand-light p-8 rounded-sm shadow-sm border border-gray-100 relative hidden lg:block">
+                    <i class="fa-solid fa-quote-left absolute top-6 right-6 text-4xl text-gray-200"></i>
+                    <div class="flex text-brand-gold text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"A hidden gem! The decor is stunning and the lamb tagine just melts in your mouth. Highly recommend to any tourist visiting Casa."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 font-bold">A</div>
+                        <div>
+                            <p class="font-bold text-sm">Amina K.</p>
+                            <p class="text-xs text-gray-500">2 weeks ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="bg-brand-dark text-gray-300 pt-20 pb-10">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+                <!-- Brand Info -->
+                <div class="col-span-1 lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-utensils text-brand-gold text-2xl"></i>
+                        <span class="font-heading font-bold text-2xl tracking-wide text-white">Dar El Kaid</span>
+                    </a>
+                    <p class="text-sm leading-relaxed mb-6">
+                        Authentic Moroccan restaurant offering traditional cuisine, warm ambiance, and an unforgettable dining experience in Casablanca.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-gold hover:text-white transition-colors"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="col-span-1">
+                    <h4 class="font-heading text-xl font-bold text-white mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-gold"></i>
+                            <span>Rue Mohamed El Alaoui,<br>Ex rue des Synagogues,<br>Casablanca 20000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-gold"></i>
+                            <a href="tel:+212662861999" class="hover:text-brand-gold transition-colors">06 62 86 19 99</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-brand-gold"></i>
+                            <a href="mailto:info@darelkaid.ma" class="hover:text-brand-gold transition-colors">info@darelkaid.ma</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Opening Hours -->
+                <div class="col-span-1">
+                    <h4 class="font-heading text-xl font-bold text-white mb-6">Hours</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Mon - Sun</span>
+                            <span class="text-white">Open - 12:00 AM</span>
+                        </li>
+                        <li class="pt-2">
+                            <span class="text-brand-gold text-xs uppercase font-bold tracking-wider block mb-1">Popular Times</span>
+                            <p class="text-xs text-gray-400">Wednesdays around lunch and dinner time are usually a little busy.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Actions -->
+                <div class="col-span-1">
+                    <h4 class="font-heading text-xl font-bold text-white mb-6">Quick Links</h4>
+                    <div class="flex flex-col gap-3">
+                        <a href="https://eat-now.io" target="_blank" class="w-full py-2.5 bg-brand-gold text-white text-center font-bold text-sm rounded-sm hover:bg-brand-accent transition-colors">
+                            <i class="fa-solid fa-calendar-check mr-2"></i> Book a Table
+                        </a>
+                        <a href="https://darelkaid.ma" target="_blank" class="w-full py-2.5 bg-gray-800 text-white text-center font-bold text-sm rounded-sm hover:bg-gray-700 transition-colors">
+                            <i class="fa-solid fa-file-pdf mr-2"></i> View Menu
+                        </a>
+                        <button class="w-full py-2.5 bg-transparent border border-gray-700 text-white text-center font-bold text-sm rounded-sm hover:border-brand-gold hover:text-brand-gold transition-colors">
+                            <i class="fa-solid fa-directions mr-2"></i> Get Directions
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2023 Restaurant Dar El Kaid. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
